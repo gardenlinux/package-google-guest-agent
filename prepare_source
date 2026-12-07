@@ -50,4 +50,4 @@ rm -rf "$workdir"
 
 apply_patches
 
-add_sbom "$dir/src" "" "google-guest-agent" "$version_orig"
+add_sbom "$dir/src" "" "google-guest-agent" "$version_orig" "application"
