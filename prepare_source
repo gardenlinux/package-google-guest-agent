@@ -1,5 +1,5 @@
 version_orig=20261118.00
-version_suffix=gl0~bp1877
+version_suffix=gl1~bp1877
 plugin_manager_commit=7375d32a516c0a37c143ec514033bdee8c504428
 
 plugin_manager_workdir="$(mktemp -d)"
@@ -50,4 +50,4 @@ rm -rf "$workdir"
 
 apply_patches
 
-add_sbom "$dir/src" "" "google-guest-agent" "$version_orig"
+add_sbom "$dir/src" "" "google-guest-agent" "$version_orig" "application"
